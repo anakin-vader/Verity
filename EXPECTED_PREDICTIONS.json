@@ -1,0 +1,202 @@
+[
+  {
+    "workflow": "binary_text",
+    "modality": "text",
+    "model_id": "component_safe_538181_binary_cnn_epoch10",
+    "probabilities": [
+      {
+        "label": "Fake",
+        "label_id": 0,
+        "probability": 0.04775650731982827
+      },
+      {
+        "label": "True",
+        "label_id": 1,
+        "probability": 0.9522434926801717
+      }
+    ],
+    "reliability": {
+      "calibrated": true,
+      "temperature": 1.2908551308704146,
+      "status": "supported",
+      "abstain": false,
+      "reason": "The score meets this category's validation-derived selective threshold. This remains a dataset classification.",
+      "threshold": 0.525,
+      "validation_evidence": {
+        "threshold": 0.525,
+        "sample_count": 18260,
+        "accuracy": 0.8627601314348302,
+        "wilson_95_lower": 0.8576927325724748,
+        "coverage": 0.5714822233350025
+      }
+    }
+  },
+  {
+    "workflow": "six_class_text",
+    "modality": "text",
+    "model_id": "20261011T180046Z_phase2a_expanded_mlp_six_adamw",
+    "probabilities": [
+      {
+        "label": "True",
+        "label_id": 0,
+        "probability": 0.6657246056169447
+      },
+      {
+        "label": "Satire / parody",
+        "label_id": 1,
+        "probability": 0.05426565051387315
+      },
+      {
+        "label": "False connection",
+        "label_id": 2,
+        "probability": 0.04982019628896489
+      },
+      {
+        "label": "Imposter content",
+        "label_id": 3,
+        "probability": 0.11259756520564997
+      },
+      {
+        "label": "Manipulated content",
+        "label_id": 4,
+        "probability": 0.05438469208639058
+      },
+      {
+        "label": "Misleading content",
+        "label_id": 5,
+        "probability": 0.06320729028817683
+      }
+    ],
+    "reliability": {
+      "calibrated": true,
+      "temperature": 1.2029029236447277,
+      "status": "supported",
+      "abstain": false,
+      "reason": "The score meets this category's validation-derived selective threshold. This remains a dataset classification.",
+      "threshold": 0.55,
+      "validation_evidence": {
+        "threshold": 0.55,
+        "sample_count": 6164,
+        "accuracy": 0.8656716417910447,
+        "wilson_95_lower": 0.8569304396671358,
+        "coverage": 0.4135247551321615
+      }
+    }
+  },
+  {
+    "workflow": "binary_image",
+    "modality": "image",
+    "model_id": "full321803_image_binary_resnet18_epoch6",
+    "probabilities": [
+      {
+        "label": "Fake",
+        "label_id": 0,
+        "probability": 0.4491218325207425
+      },
+      {
+        "label": "True",
+        "label_id": 1,
+        "probability": 0.5508781674792576
+      }
+    ],
+    "reliability": {
+      "calibrated": true,
+      "temperature": 1.31012886648797,
+      "status": "low_confidence",
+      "abstain": true,
+      "reason": "The category score is below its saved validation-derived selective threshold.",
+      "threshold": 0.75,
+      "validation_evidence": {
+        "threshold": 0.75,
+        "sample_count": 1426,
+        "accuracy": 0.8709677419354839,
+        "wilson_95_lower": 0.8525659909972975,
+        "coverage": 0.07826134679765107
+      }
+    }
+  },
+  {
+    "workflow": "binary_fusion",
+    "modality": "multimodal",
+    "model_id": "full321803_fusion_binary_epoch5",
+    "probabilities": [
+      {
+        "label": "Fake",
+        "label_id": 0,
+        "probability": 0.235435081302568
+      },
+      {
+        "label": "True",
+        "label_id": 1,
+        "probability": 0.7645649186974319
+      }
+    ],
+    "reliability": {
+      "calibrated": true,
+      "temperature": 1.3413276779007857,
+      "status": "supported",
+      "abstain": false,
+      "reason": "The score meets this category's validation-derived selective threshold. This remains a dataset classification.",
+      "threshold": 0.6,
+      "validation_evidence": {
+        "threshold": 0.6,
+        "sample_count": 8854,
+        "accuracy": 0.8575784955952112,
+        "wilson_95_lower": 0.8501436833495173,
+        "coverage": 0.4859228362877998
+      }
+    }
+  },
+  {
+    "workflow": "six_class_fusion",
+    "modality": "multimodal",
+    "model_id": "media_multimodal_six_class_06952d71e83d",
+    "probabilities": [
+      {
+        "label": "True",
+        "label_id": 0,
+        "probability": 0.5030373749805908
+      },
+      {
+        "label": "Satire / parody",
+        "label_id": 1,
+        "probability": 0.03231309975603772
+      },
+      {
+        "label": "False connection",
+        "label_id": 2,
+        "probability": 0.2915671032664873
+      },
+      {
+        "label": "Imposter content",
+        "label_id": 3,
+        "probability": 0.09882770935536148
+      },
+      {
+        "label": "Manipulated content",
+        "label_id": 4,
+        "probability": 0.007864185619418124
+      },
+      {
+        "label": "Misleading content",
+        "label_id": 5,
+        "probability": 0.06639052702210461
+      }
+    ],
+    "reliability": {
+      "calibrated": true,
+      "temperature": 1.0648840782439768,
+      "status": "low_confidence",
+      "abstain": true,
+      "reason": "The category score is below its saved validation-derived selective threshold.",
+      "threshold": 0.625,
+      "validation_evidence": {
+        "threshold": 0.625,
+        "sample_count": 2410,
+        "accuracy": 0.8668049792531121,
+        "wilson_95_lower": 0.8526534350944864,
+        "coverage": 0.4051782111634163
+      }
+    }
+  }
+]

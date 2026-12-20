@@ -1,0 +1,3732 @@
+{
+  "entries": [
+    {
+      "ecosystem": "PyPI",
+      "package": "Jinja2",
+      "version": "3.1.6",
+      "license": "",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/Jinja2_3.1.6/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "MarkupSafe",
+      "version": "3.0.4",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/MarkupSafe_3.0.4/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "annotated-doc",
+      "version": "0.0.4",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/annotated-doc_0.0.4/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/annotated-types_0.8.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "anyio",
+      "version": "4.16.0",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/anyio_4.16.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "certifi",
+      "version": "2026.10.23",
+      "license": "MPL-2.0",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/certifi_2026.10.23/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "click",
+      "version": "8.5.0",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/click_8.5.0/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "fastapi",
+      "version": "0.140.0",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/fastapi_0.140.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "filelock",
+      "version": "4.3.0",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/filelock_4.3.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "fsspec",
+      "version": "2026.9.0",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/fsspec_2026.9.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/h11_0.16.0/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "httpcore",
+      "version": "1.0.9",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/httpcore_1.0.9/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "httpx",
+      "version": "0.28.1",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/httpx_0.28.1/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "idna",
+      "version": "3.20",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/idna_3.20/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "joblib",
+      "version": "1.5.0",
+      "license": "BSD 3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/joblib_1.5.0/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "mpmath",
+      "version": "1.3.0",
+      "license": "BSD",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/mpmath_1.3.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "networkx",
+      "version": "3.7",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/networkx_3.7/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "numpy",
+      "version": "2.2.5",
+      "license": "See upstream license files",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/numpy_2.2.5/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pillow",
+      "version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/pillow_13.0.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pydantic",
+      "version": "2.11.5",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/pydantic_2.11.5/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pydantic_core",
+      "version": "2.33.2",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/pydantic_core_2.33.2/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "scikit-learn",
+      "version": "1.6.1",
+      "license": "See upstream license files",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/scikit-learn_1.6.1/COPYING"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "scipy",
+      "version": "1.15.2",
+      "license": "See upstream license files",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/scipy_1.15.2/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "setuptools",
+      "version": "84.2.1",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE.APACHE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE.BSD",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE.txt",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/licenses/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/LICENSE",
+        "third_party_licenses/python/setuptools_84.2.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "starlette",
+      "version": "1.3.1",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/starlette_1.3.1/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "sympy",
+      "version": "1.14.0",
+      "license": "BSD",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/sympy_1.14.0/licenses/AUTHORS",
+        "third_party_licenses/python/sympy_1.14.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "threadpoolctl",
+      "version": "3.7.0",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/threadpoolctl_3.7.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "torch",
+      "version": "2.13.0+cpu",
+      "license": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/FP16/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/FXdiv/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/NNPACK/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/NVTX/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/NVTX/docs/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/NVTX/python/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/NVTX/tools/docs/github-markdown-css/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/VulkanMemoryAllocator/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/XNNPACK/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/aiter/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/aiter/3rdparty/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/aiter/3rdparty/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/benchmark/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cpp-httplib/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cpuinfo/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cpuinfo/deps/clog/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cudnn_frontend/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cutlass/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/cutlass/python/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/cpuinfo/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/cutlass/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/cutlass/python/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/external/hipify_torch/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/fbgemm_gpu/docs/src/general/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/csrc/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/csrc/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/csrc/cutlass/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/flash_attn/cute/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/third_party/aiter/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/third_party/aiter/3rdparty/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flash-attention/third_party/aiter/3rdparty/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flatbuffers/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flatbuffers/dart/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/flatbuffers/swift/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/fmt/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/gemmlowp/gemmlowp/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/gloo/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/ideep/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/ideep/mkl-dnn/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/ideep/mkl-dnn/third_party/gtest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/ideep/mkl-dnn/third_party/opencl/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/3rdparty/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/dynolog/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/fmt/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/kineto/libkineto/third_party/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/llvm-openmp/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mimalloc/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/miniz-3.0.2/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/composable_kernel/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/composable_kernel/docs/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/cutlass/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/cutlass/python/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/external/hipify_torch/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/mslk/mslk/attention/flash_attn/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/onnx/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/onnx/third_party/pybind11/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/third_party/benchmark/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/third_party/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/third_party/googletest/googlemock/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/protobuf/third_party/googletest/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/psimd/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/pthreadpool/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/pybind11/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/python-peachpy/LICENSE.rst",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/sleef/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/LICENSE.txt",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/googletest/googletest/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/libnop/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/libuv/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/pybind11/LICENSE",
+        "third_party_licenses/python/torch_2.13.0+cpu/licenses/third_party/tensorpipe/third_party/pybind11/tools/clang/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "torchvision",
+      "version": "0.28.0+cpu",
+      "license": "BSD",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/torchvision_0.28.0+cpu/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "typing-inspection",
+      "version": "0.4.4",
+      "license": "MIT",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/typing-inspection_0.4.4/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/typing_extensions_4.16.0/licenses/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "uvicorn",
+      "version": "0.34.2",
+      "license": "BSD-3-Clause",
+      "origin": "Verified wheel",
+      "files": [
+        "third_party_licenses/python/uvicorn_0.34.2/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@adobe/css-tools",
+      "version": "4.5.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_adobe__css-tools_4.5.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@alloc/quick-lru",
+      "version": "5.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_alloc__quick-lru_5.3.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@asamuzakjp/css-color",
+      "version": "3.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_asamuzakjp__css-color_3.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/code-frame",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__code-frame_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/compat-data",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__compat-data_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/core",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__core_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/generator",
+      "version": "7.29.8",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__generator_7.29.8/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-compilation-targets",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-compilation-targets_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-globals",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-globals_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-module-imports",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-module-imports_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-module-transforms",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-module-transforms_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-plugin-utils",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-plugin-utils_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-string-parser",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-string-parser_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-validator-identifier_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helper-validator-option",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helper-validator-option_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/helpers",
+      "version": "7.29.10",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__helpers_7.29.10/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/parser",
+      "version": "7.29.9",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__parser_7.29.9/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/plugin-transform-react-jsx-self",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__plugin-transform-react-jsx-self_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/plugin-transform-react-jsx-source",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__plugin-transform-react-jsx-source_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/runtime",
+      "version": "7.29.10",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__runtime_7.29.10/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/template",
+      "version": "7.29.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__template_7.29.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/traverse",
+      "version": "7.29.10",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__traverse_7.29.10/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@babel/types",
+      "version": "7.29.8",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_babel__types_7.29.8/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@csstools/color-helpers",
+      "version": "5.1.0",
+      "license": "MIT-0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_csstools__color-helpers_5.1.0/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@csstools/css-calc",
+      "version": "2.1.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_csstools__css-calc_2.1.4/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@csstools/css-color-parser",
+      "version": "3.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_csstools__css-color-parser_3.1.0/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@csstools/css-parser-algorithms",
+      "version": "3.0.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_csstools__css-parser-algorithms_3.0.5/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@csstools/css-tokenizer",
+      "version": "3.0.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_csstools__css-tokenizer_3.0.4/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_jridgewell__gen-mapping_0.3.13/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_jridgewell__remapping_2.3.5/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@jridgewell/resolve-uri",
+      "version": "3.1.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_jridgewell__resolve-uri_3.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_jridgewell__sourcemap-codec_1.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_jridgewell__trace-mapping_0.3.31/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@napi-rs/lzma-linux-x64-gnu",
+      "version": "1.5.1",
+      "license": "MIT",
+      "origin": "Integrity-verified optional npm tarball",
+      "files": [],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@nodelib/fs.scandir",
+      "version": "2.1.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_nodelib__fs.scandir_2.1.5/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@nodelib/fs.stat",
+      "version": "2.0.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_nodelib__fs.stat_2.0.5/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@nodelib/fs.walk",
+      "version": "1.2.8",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_nodelib__fs.walk_1.2.8/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@standard-schema/spec",
+      "version": "1.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_standard-schema__spec_1.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@testing-library/dom",
+      "version": "10.4.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_testing-library__dom_10.4.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@testing-library/jest-dom",
+      "version": "6.6.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_testing-library__jest-dom_6.6.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@testing-library/react",
+      "version": "16.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_testing-library__react_16.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/aria-query",
+      "version": "5.0.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__aria-query_5.0.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/babel__core",
+      "version": "7.20.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__babel__core_7.20.5/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/babel__generator",
+      "version": "7.27.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__babel__generator_7.27.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/babel__template",
+      "version": "7.4.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__babel__template_7.4.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/babel__traverse",
+      "version": "7.28.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__babel__traverse_7.28.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/chai",
+      "version": "5.2.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__chai_5.2.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/deep-eql",
+      "version": "4.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__deep-eql_4.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/estree",
+      "version": "1.0.9",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__estree_1.0.9/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/node",
+      "version": "22.10.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__node_22.10.5/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/react-dom",
+      "version": "19.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__react-dom_19.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@types/react",
+      "version": "19.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_types__react_19.0.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitejs/plugin-react",
+      "version": "4.3.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitejs__plugin-react_4.3.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/expect",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__expect_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/mocker",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__mocker_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/pretty-format",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__pretty-format_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/runner",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__runner_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/snapshot",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__snapshot_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/spy",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__spy_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@vitest/utils",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/_vitest__utils_4.1.12/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "agent-base",
+      "version": "7.1.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/agent-base_7.1.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ansi-regex",
+      "version": "5.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ansi-regex_5.0.1/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ansi-styles",
+      "version": "4.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ansi-styles_4.3.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ansi-styles",
+      "version": "5.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ansi-styles_5.2.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "any-promise",
+      "version": "1.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/any-promise_1.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "anymatch",
+      "version": "3.1.3",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/anymatch_3.1.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "arg",
+      "version": "5.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/arg_5.0.2/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "aria-query",
+      "version": "5.3.0",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/aria-query_5.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "aria-query",
+      "version": "5.3.2",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/aria-query_5.3.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "assertion-error",
+      "version": "2.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/assertion-error_2.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "asynckit",
+      "version": "0.4.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/asynckit_0.4.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "autoprefixer",
+      "version": "10.4.20",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/autoprefixer_10.4.20/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "baseline-browser-mapping",
+      "version": "2.11.28",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/baseline-browser-mapping_2.11.28/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "binary-extensions",
+      "version": "2.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/binary-extensions_2.3.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "braces",
+      "version": "3.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/braces_3.0.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "browserslist",
+      "version": "4.29.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/browserslist_4.29.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/call-bind-apply-helpers_1.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "camelcase-css",
+      "version": "2.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/camelcase-css_2.0.1/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "caniuse-lite",
+      "version": "1.0.30001815",
+      "license": "CC-BY-4.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/caniuse-lite_1.0.30001815/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "chai",
+      "version": "6.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/chai_6.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "chalk",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/chalk_3.0.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "chokidar",
+      "version": "3.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/chokidar_3.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "color-convert",
+      "version": "2.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/color-convert_2.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "color-name",
+      "version": "1.1.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/color-name_1.1.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "combined-stream",
+      "version": "1.0.8",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/combined-stream_1.0.8/License"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "commander",
+      "version": "4.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/commander_4.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "convert-source-map",
+      "version": "2.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/convert-source-map_2.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "css.escape",
+      "version": "1.5.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/css.escape_1.5.1/LICENSE-MIT.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "cssesc",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/cssesc_3.0.0/LICENSE-MIT.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "cssstyle",
+      "version": "4.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/cssstyle_4.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "csstype",
+      "version": "3.2.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/csstype_3.2.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "data-urls",
+      "version": "5.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/data-urls_5.0.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/debug_4.4.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "decimal.js",
+      "version": "10.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/decimal.js_10.6.0/LICENCE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "delayed-stream",
+      "version": "1.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/delayed-stream_1.0.0/License"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dequal",
+      "version": "2.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/dequal_2.0.3/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "didyoumean",
+      "version": "1.2.2",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/didyoumean_1.2.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dlv",
+      "version": "1.1.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/dlv_1.1.3/README-license-reference.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dom-accessibility-api",
+      "version": "0.5.16",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/dom-accessibility-api_0.5.16/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dom-accessibility-api",
+      "version": "0.6.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/dom-accessibility-api_0.6.3/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "dunder-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/dunder-proto_1.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "electron-to-chromium",
+      "version": "1.5.452",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/electron-to-chromium_1.5.452/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/entities_6.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "es-define-property",
+      "version": "1.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/es-define-property_1.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "es-errors",
+      "version": "1.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/es-errors_1.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "es-module-lexer",
+      "version": "2.3.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/es-module-lexer_2.3.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "es-object-atoms",
+      "version": "1.1.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/es-object-atoms_1.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "es-set-tostringtag",
+      "version": "2.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/es-set-tostringtag_2.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "esbuild",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "escalade",
+      "version": "3.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/escalade_3.2.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "estree-walker",
+      "version": "3.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/estree-walker_3.0.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "expect-type",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/expect-type_1.4.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fast-glob",
+      "version": "3.3.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/fast-glob_3.3.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fastq",
+      "version": "1.20.3",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/fastq_1.20.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/fdir_6.5.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fill-range",
+      "version": "7.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/fill-range_7.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "form-data",
+      "version": "4.0.6",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/form-data_4.0.6/License"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fraction.js",
+      "version": "4.3.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/fraction.js_4.3.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "fsevents",
+      "version": "2.3.3",
+      "license": "MIT",
+      "origin": "Integrity-verified optional npm tarball",
+      "files": [
+        "third_party_licenses/npm/fsevents_2.3.3/LICENSE"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "function-bind",
+      "version": "1.1.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/function-bind_1.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "gensync",
+      "version": "1.0.0-beta.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/gensync_1.0.0-beta.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "get-intrinsic",
+      "version": "1.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/get-intrinsic_1.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "get-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/get-proto_1.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "glob-parent",
+      "version": "5.1.2",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/glob-parent_5.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "glob-parent",
+      "version": "6.0.2",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/glob-parent_6.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "gopd",
+      "version": "1.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/gopd_1.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "has-flag",
+      "version": "4.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/has-flag_4.0.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "has-symbols",
+      "version": "1.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/has-symbols_1.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "has-tostringtag",
+      "version": "1.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/has-tostringtag_1.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "hasown",
+      "version": "2.0.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/hasown_2.0.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "html-encoding-sniffer",
+      "version": "4.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/html-encoding-sniffer_4.0.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "http-proxy-agent",
+      "version": "7.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/http-proxy-agent_7.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "https-proxy-agent",
+      "version": "7.0.6",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/https-proxy-agent_7.0.6/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "iconv-lite",
+      "version": "0.6.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/iconv-lite_0.6.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "indent-string",
+      "version": "4.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/indent-string_4.0.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-binary-path",
+      "version": "2.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-binary-path_2.1.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-core-module",
+      "version": "2.17.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-core-module_2.17.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-extglob",
+      "version": "2.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-extglob_2.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-glob",
+      "version": "4.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-glob_4.0.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-number",
+      "version": "7.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-number_7.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "is-potential-custom-element-name",
+      "version": "1.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/is-potential-custom-element-name_1.0.1/LICENSE-MIT.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "jiti",
+      "version": "1.21.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/jiti_1.21.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "js-tokens",
+      "version": "4.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/js-tokens_4.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "jsdom",
+      "version": "25.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/jsdom_25.0.1/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "jsesc",
+      "version": "3.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/jsesc_3.1.0/LICENSE-MIT.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "json5",
+      "version": "2.2.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/json5_2.2.3/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lilconfig",
+      "version": "3.1.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lilconfig_3.1.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lines-and-columns",
+      "version": "1.2.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lines-and-columns_1.2.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "version": "4.18.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lodash_4.18.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lru-cache",
+      "version": "10.4.3",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lru-cache_10.4.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lru-cache",
+      "version": "5.1.1",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lru-cache_5.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lucide-react",
+      "version": "0.468.0",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lucide-react_0.468.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lz-string",
+      "version": "1.5.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/lz-string_1.5.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "magic-string",
+      "version": "0.30.21",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/magic-string_0.30.21/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "math-intrinsics",
+      "version": "1.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/math-intrinsics_1.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "merge2",
+      "version": "1.4.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/merge2_1.4.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "micromatch",
+      "version": "4.0.8",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/micromatch_4.0.8/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/mime-db_1.52.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/mime-types_2.1.35/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "min-indent",
+      "version": "1.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/min-indent_1.0.1/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ms_2.1.3/license.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "mz",
+      "version": "2.7.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/mz_2.7.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "nanoid",
+      "version": "3.3.20",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/nanoid_3.3.20/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "node-releases",
+      "version": "2.0.58",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/node-releases_2.0.58/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "normalize-path",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/normalize-path_3.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "normalize-range",
+      "version": "0.1.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/normalize-range_0.1.2/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "nwsapi",
+      "version": "2.2.28",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/nwsapi_2.2.28/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "object-assign",
+      "version": "4.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/object-assign_4.1.1/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "object-hash",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/object-hash_3.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "obug",
+      "version": "2.2.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/obug_2.2.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/parse5_7.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "path-parse",
+      "version": "1.0.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/path-parse_1.0.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "pathe",
+      "version": "2.0.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/pathe_2.0.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/picocolors_1.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "picomatch",
+      "version": "2.3.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/picomatch_2.3.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/picomatch_4.0.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "pirates",
+      "version": "4.0.7",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/pirates_4.0.7/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-import",
+      "version": "15.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-import_15.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-js",
+      "version": "4.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-js_4.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-load-config",
+      "version": "4.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-load-config_4.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-nested",
+      "version": "6.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-nested_6.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-selector-parser",
+      "version": "6.1.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-selector-parser_6.1.5/LICENSE-MIT"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss-value-parser",
+      "version": "4.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss-value-parser_4.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "postcss",
+      "version": "8.5.23",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/postcss_8.5.23/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "pretty-format",
+      "version": "27.5.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/pretty-format_27.5.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "punycode",
+      "version": "2.3.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/punycode_2.3.1/LICENSE-MIT.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "queue-microtask",
+      "version": "1.2.3",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/queue-microtask_1.2.3/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "react-dom",
+      "version": "19.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/react-dom_19.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "react-is",
+      "version": "17.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/react-is_17.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "react-refresh",
+      "version": "0.14.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/react-refresh_0.14.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "react",
+      "version": "19.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/react_19.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "read-cache",
+      "version": "1.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/read-cache_1.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "readdirp",
+      "version": "3.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/readdirp_3.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "redent",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/redent_3.0.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "resolve",
+      "version": "1.22.13",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/resolve_1.22.13/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "reusify",
+      "version": "1.1.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/reusify_1.1.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "rollup",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "rrweb-cssom",
+      "version": "0.7.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/rrweb-cssom_0.7.1/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "rrweb-cssom",
+      "version": "0.8.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/rrweb-cssom_0.8.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "run-parallel",
+      "version": "1.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/run-parallel_1.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/safer-buffer_2.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "saxes",
+      "version": "6.0.0",
+      "license": "ISC",
+      "origin": "Exact npm gitHead commit",
+      "files": [
+        "third_party_licenses/npm/saxes_6.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "scheduler",
+      "version": "0.25.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/scheduler_0.25.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "semver",
+      "version": "6.3.2",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/semver_6.3.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "siginfo",
+      "version": "2.0.0",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/siginfo_2.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "source-map-js",
+      "version": "1.2.2",
+      "license": "BSD-3-Clause",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/source-map-js_1.2.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "stackback",
+      "version": "0.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/stackback_0.0.2/V8-embedded-notice.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "std-env",
+      "version": "4.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/std-env_4.3.0/LICENCE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "strip-indent",
+      "version": "3.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/strip-indent_3.0.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "sucrase",
+      "version": "3.35.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/sucrase_3.35.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "supports-color",
+      "version": "7.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/supports-color_7.2.0/license"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "supports-preserve-symlinks-flag",
+      "version": "1.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/supports-preserve-symlinks-flag_1.0.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "symbol-tree",
+      "version": "3.2.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/symbol-tree_3.2.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tailwindcss",
+      "version": "3.4.17",
+      "license": "MIT",
+      "origin": "Locked npm archive, root LICENSE and src/css/LICENSE for Preflight",
+      "files": [
+        "third_party_licenses/npm/tailwindcss_3.4.17/LICENSE",
+        "third_party_licenses/npm/tailwindcss_3.4.17/Preflight-LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "thenify-all",
+      "version": "1.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/thenify-all_1.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "thenify",
+      "version": "3.3.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/thenify_3.3.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tinybench",
+      "version": "2.9.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tinybench_2.9.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tinyexec",
+      "version": "1.6.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tinyexec_1.6.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tinyglobby_0.2.17/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tinyrainbow",
+      "version": "3.2.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tinyrainbow_3.2.1/LICENCE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tldts-core",
+      "version": "6.1.86",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tldts-core_6.1.86/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tldts",
+      "version": "6.1.86",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tldts_6.1.86/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "to-regex-range",
+      "version": "5.0.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/to-regex-range_5.0.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tough-cookie",
+      "version": "5.1.2",
+      "license": "BSD-3-Clause",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tough-cookie_5.1.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tr46",
+      "version": "5.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/tr46_5.1.1/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ts-interface-checker",
+      "version": "0.1.13",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ts-interface-checker_0.1.13/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "typescript",
+      "version": "5.7.2",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/typescript_5.7.2/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "undici-types",
+      "version": "6.20.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/undici-types_6.20.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "update-browserslist-db",
+      "version": "1.3.4",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/update-browserslist-db_1.3.4/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "util-deprecate",
+      "version": "1.0.2",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/util-deprecate_1.0.2/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "vite",
+      "version": "6.4.6",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/vite_6.4.6/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "vitest",
+      "version": "4.1.12",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/vitest_4.1.12/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "w3c-xmlserializer",
+      "version": "5.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/w3c-xmlserializer_5.0.0/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "webidl-conversions",
+      "version": "7.0.0",
+      "license": "BSD-2-Clause",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/webidl-conversions_7.0.0/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "whatwg-encoding",
+      "version": "3.1.1",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/whatwg-encoding_3.1.1/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "whatwg-mimetype",
+      "version": "4.0.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/whatwg-mimetype_4.0.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "whatwg-url",
+      "version": "14.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/whatwg-url_14.2.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "why-is-node-running",
+      "version": "2.3.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/why-is-node-running_2.3.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ws",
+      "version": "8.23.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/ws_8.23.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "xml-name-validator",
+      "version": "5.0.0",
+      "license": "Apache-2.0",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/xml-name-validator_5.0.0/LICENSE.txt"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "xmlchars",
+      "version": "2.2.0",
+      "license": "MIT",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/xmlchars_2.2.0/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "yallist",
+      "version": "3.1.1",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/yallist_3.1.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "yaml",
+      "version": "2.9.1",
+      "license": "ISC",
+      "origin": "Installed exact locked package",
+      "files": [
+        "third_party_licenses/npm/yaml_2.9.1/LICENSE"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/esbuild_0.25.12/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-android-arm-eabi",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-android-arm64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-darwin-arm64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-darwin-x64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-freebsd-arm64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-freebsd-x64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-linux-x64-musl",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-openbsd-x64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-openharmony-arm64",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": false
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.64.5",
+      "license": "MIT",
+      "origin": "Platform-specific binary package, corresponding exact upstream parent notice",
+      "files": [
+        "third_party_licenses/npm/rollup_4.64.5/LICENSE.md"
+      ],
+      "installed_on_windows": true
+    },
+    {
+      "ecosystem": "npm",
+      "package": "Feather icon upstream attribution (Lucide includes Feather portions)",
+      "version": "4.29.2",
+      "license": "MIT",
+      "origin": "Pinned upstream Feather tag",
+      "files": [
+        "third_party_licenses/npm/feather-icons_4.29.2/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pip",
+      "version": "26.2",
+      "license": "MIT",
+      "origin": "Verified bootstrap wheel",
+      "files": [
+        "third_party_licenses/python/pip_26.2/licenses/AUTHORS.txt",
+        "third_party_licenses/python/pip_26.2/licenses/LICENSE.txt",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/certifi/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/distro/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/idna/LICENSE.md",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/msgpack/COPYING",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/packaging/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/platformdirs/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/pygments/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/requests/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/resolvelib/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/rich/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/tomli/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/tomli_w/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/truststore/LICENSE",
+        "third_party_licenses/python/pip_26.2/licenses/src/pip/_vendor/urllib3/LICENSE.txt"
+      ]
+    }
+  ],
+  "compiled_frontend": [
+    "react@19.0.0",
+    "react-dom@19.0.0",
+    "scheduler@0.25.0",
+    "lucide-react@0.468.0",
+    "tailwindcss@3.4.17",
+    "vite@6.4.6"
+  ],
+  "unresolved_non_distributed_development_or_optional_notices": [
+    "@napi-rs/lzma-linux-x64-gnu@1.5.1 (no license file in exact package)",
+    "dlv@1.1.3 (MIT declared; exact copyright notice absent from published package)",
+    "stackback@0.0.2 (MIT declared; exact MIT text absent; embedded V8 notice retained)"
+  ]
+}

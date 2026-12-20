@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-11-16",
+  "decision": "RETAIN_ALL_FIVE_DEFAULTS_NO_PROMOTION",
+  "defaults": [
+    {
+      "workflow": "binary_text_CNN",
+      "id": "component_safe_538181_binary_cnn_epoch10",
+      "artifact_path": "runs/component_safe_538181_binary_cnn_epoch10",
+      "files": {
+        "calibration.json": "bf0afc8772701e87e973fb1e22f13165cca8a18964454abf0488e1efc7dfa549",
+        "config.json": "c2059b1d93d081809513ca02cfd2c18f8fae68e79953dcc9c93fead71b9b2436",
+        "metrics.json": "bd41d2048afdfc320e000d071ee9fe254ed5e72f11da5fc5d15fe8250989b602",
+        "vocabulary.json": "3eafef050faf08115fc32ce46a9fce48243075c413466fea12bafbf181ff6eda",
+        "weights.pt": "1613d9ef1f79e2ed19426f3347226e360a860047f622fda848544e3da357bda5"
+      },
+      "learned_state_sha256": {
+        "vocabulary.json": "3eafef050faf08115fc32ce46a9fce48243075c413466fea12bafbf181ff6eda",
+        "weights.pt": "1613d9ef1f79e2ed19426f3347226e360a860047f622fda848544e3da357bda5"
+      },
+      "bundle_rule": "Preserve original head and embedded encoder tensors/preprocessing/calibration as one frozen serving bundle; no extractor substitution",
+      "selection_decision": "RETAIN_EXISTING_DEFAULT",
+      "strict_component_safe_six_qualification": "See docs/SCIENCE.md"
+    },
+    {
+      "workflow": "six_class_text_MLP",
+      "id": "20261011T180046Z_phase2a_expanded_mlp_six_adamw",
+      "artifact_path": "runs/20261011T180046Z_phase2a_expanded/mlp_six_adamw",
+      "files": {
+        "weights.pt": "eb65769e4d132c35a33410f65c848af5fcd8bf9b1c7ebeb563be7f1eff93b130",
+        "config.json": "fc7d338361278b9a59841e83b4cb7486e1466ce9edf1b43caae2552480336987",
+        "metrics.json": "153b5d6022656f9be89f99b96205e9fce3632849974fbf9e876f0477c2303d44",
+        "calibration.json": "5db4e1c29e60d6962c2de8ff516aea7c35e4add72cc95a72284ae5f4bfcc7394",
+        "vectorizer.joblib": "a7152975dc12deaa85001f9ceede8457310522e3e2754e94b312eebd6ff77a4d"
+      },
+      "learned_state_sha256": {
+        "weights.pt": "eb65769e4d132c35a33410f65c848af5fcd8bf9b1c7ebeb563be7f1eff93b130",
+        "vectorizer.joblib": "a7152975dc12deaa85001f9ceede8457310522e3e2754e94b312eebd6ff77a4d"
+      },
+      "bundle_rule": "Preserve original head and embedded encoder tensors/preprocessing/calibration as one frozen serving bundle; no extractor substitution",
+      "selection_decision": "RETAIN_EXISTING_DEFAULT",
+      "strict_component_safe_six_qualification": "See docs/SCIENCE.md"
+    },
+    {
+      "workflow": "binary_image_ResNet18",
+      "id": "full321803_image_binary_resnet18_epoch6",
+      "artifact_path": "image_runs/deployments/qualified_full321803_20261109/full321803_image_binary_resnet18_epoch6",
+      "files": {
+        "calibration.json": "c65e718ca5582edc6322225bcdfcaa37e83bcfc03bd01fae172d0b59c41e8280",
+        "cohorts.json": "f52003aec550792b636608975e1456dc967235bfa8af368e74fa2a48786d36c4",
+        "config.json": "b09c6ae44acaeee9ccf22244546fabc94e61628d1aec648056062b9919db7110",
+        "metrics.json": "a219551be869c5fc117b3a4eb6279731e7e3562a04b73fab5c9b3eef83010988",
+        "selection.json": "5521bcfe5c8a012df4e7cb7f59d48c29daa234bf3e2ff8bdf0a008d61fe88c2b",
+        "verification.json": "4c601a66f3e683ff7b05a3d28ba15bcf278d47a17ef221fb7a131db632b370fe",
+        "weights.pt": "494f5e56729decca9cfe07061f14e455cbcb1d5fd3f44bc695568e98e3a76f44",
+        "scientific_qualification.json": "1e0ec829e9a962a663ee810f965a75b90ed5e48a71f3394746ab3c01e6850450"
+      },
+      "learned_state_sha256": {
+        "weights.pt": "494f5e56729decca9cfe07061f14e455cbcb1d5fd3f44bc695568e98e3a76f44"
+      },
+      "bundle_rule": "Preserve original head and embedded encoder tensors/preprocessing/calibration as one frozen serving bundle; no extractor substitution",
+      "selection_decision": "RETAIN_EXISTING_DEFAULT",
+      "strict_component_safe_six_qualification": "See docs/SCIENCE.md"
+    },
+    {
+      "workflow": "binary_fusion",
+      "id": "full321803_fusion_binary_epoch5",
+      "artifact_path": "image_runs/deployments/qualified_full321803_20261109/full321803_fusion_binary_epoch5",
+      "files": {
+        "calibration.json": "7dbb9058f05d26e152e90817582f6991db6c378c99dece7a1f28b4be1c4b452b",
+        "cohorts.json": "f52003aec550792b636608975e1456dc967235bfa8af368e74fa2a48786d36c4",
+        "config.json": "720433f386da75b9c6829a53ef54f5661f0b9154fba0eb9817b92b7f88bff159",
+        "metrics.json": "0eb14aecf8bb1c45513103db1cd0b64290d0de05546a51a13a7a985c538545ee",
+        "selection.json": "bec501766918707e19a620679e41716d4f115bc7ec6f0205e4759bbfc2665499",
+        "verification.json": "f2a1637a76933d7fbb18fb5b6a40308d1f81771f4f50a706d1714f98ef2e7ced",
+        "vocabulary.json": "cfaa38e7b4a80a21e6fa5405101299e93a2c1c224d87cf112c7e07f7ca51375f",
+        "weights.pt": "f9b97fabfdbeae684b380034f09b667ce9712fb1d48d06117a5b9607684a0d66",
+        "scientific_qualification.json": "a0480cecebc70042d954b315f87095fccabd4cc3f310c0cfb4de689b221f0435"
+      },
+      "learned_state_sha256": {
+        "vocabulary.json": "cfaa38e7b4a80a21e6fa5405101299e93a2c1c224d87cf112c7e07f7ca51375f",
+        "weights.pt": "f9b97fabfdbeae684b380034f09b667ce9712fb1d48d06117a5b9607684a0d66"
+      },
+      "bundle_rule": "Preserve original head and embedded encoder tensors/preprocessing/calibration as one frozen serving bundle; no extractor substitution",
+      "selection_decision": "RETAIN_EXISTING_DEFAULT",
+      "strict_component_safe_six_qualification": "See docs/SCIENCE.md"
+    },
+    {
+      "workflow": "six_class_fusion",
+      "id": "media_multimodal_six_class_06952d71e83d",
+      "artifact_path": "image_runs/deployments/20261014T141523744741Z_9109f700/media_multimodal_six_class_06952d71e83d",
+      "files": {
+        "weights.pt": "0574bb525d06167f00b6e290d746066185db299b71355bdaa9c98d09200c56a0",
+        "config.json": "caf9384c9ae9750d8b46a47435330988495dd4b9127d3f127ddcdb51d4329c6f",
+        "calibration.json": "b4a730a407b64f36d73e59aae3746f1107942338b2164e19bb57f3e1f1d3803a",
+        "metrics.json": "99ed2fadb80f6ee781de39aa124c91c7f3dce02c8d82a153eeb3a744b5913b9e",
+        "provenance.json": "987dcff07963fdc43f483679aaad9b09b91011c636f6b029edcc6dffeb39f44e",
+        "history.json": "53a75effd11b2aa84979eacd066b7a4047fa4e37af566fbc533c872a9e322a76",
+        "cohorts.json": "0f06b5487314176a624ef360e8313209e3d281c1cdbf1a0ede13f7b4e53bbb7e",
+        "selection.json": "15090d586f10c0500e17f60e01a003aa555c9308804b2ceb3bf127cfad0c7291",
+        "selection_before_test.json": "416d5ba2c172d483e854d356963eaf812db40d36afe52c2d7f5f5f7317891f7c",
+        "vocabulary.json": "ba139001c20b8e9ab514f33cb400de1f27f370a1b6e772480d302029218f2937",
+        "verification.json": "53edf57fc47dffba1dbb06ac6c5af771b4a1fe0359ad1fcc87ec77536d252000"
+      },
+      "learned_state_sha256": {
+        "weights.pt": "0574bb525d06167f00b6e290d746066185db299b71355bdaa9c98d09200c56a0",
+        "vocabulary.json": "ba139001c20b8e9ab514f33cb400de1f27f370a1b6e772480d302029218f2937"
+      },
+      "bundle_rule": "Preserve original head and embedded encoder tensors/preprocessing/calibration as one frozen serving bundle; no extractor substitution",
+      "selection_decision": "RETAIN_EXISTING_DEFAULT",
+      "strict_component_safe_six_qualification": "UNRESOLVED"
+    }
+  ],
+  "registry_sha256": "47a4eebfa8207019020fb577a4d4c595f22a63dd465fee8d225f27d82935d53a",
+  "media_registry_sha256": "b2df05a80630ea126d40f12ae151138976b8cf60d6caa55d4111364bb8fc43c7",
+  "published_entries_retained": 17,
+  "model_parameters_changed": false,
+  "calibration_or_thresholds_changed": false
+}

@@ -1,0 +1,2 @@
+# Preserve byte-exact package hashes across platforms and Git checkouts.
+* -text

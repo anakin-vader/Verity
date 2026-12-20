@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use Verity, please cite the project and the original Fakeddit paper."
+title: Verity
+type: software
+authors:
+  # Personal attribution awaits owner approval.
+  - name: Verity project

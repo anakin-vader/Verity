@@ -1,0 +1,9 @@
+packages:
+  - '.'
+allowBuilds:
+  esbuild: true
+overrides:
+  postcss: 8.5.23
+  postcss-selector-parser@6: 6.1.5
+  semver@6: 6.3.2
+  ws@8: 8.23.0
