@@ -16,10 +16,10 @@ Use the saved model cards, cohort summaries and attributed evaluation views when
 
 Each score refers to the default model’s own recorded evaluation cohort. These cohorts differ in task, size and historical exposure. The numbers support provenance and model identification. They do not establish a single matched ranking.
 
-| Workflow | Evaluation records | Macro-F1 |
-|---|---:|---:|
-| Binary text CNN | 13,612 | 0.810574 |
-| Six-class text MLP | 7,556 | 0.556258 |
-| Binary image ResNet18 | 8,993 | 0.701892 |
-| Binary fusion | 8,993 | 0.825550 |
-| Legacy six-class fusion | 3,038 | 0.604342 |
+| Workflow | Evaluation records | Accuracy | Macro-F1 | Study disposition |
+|---|---:|---:|---:|---|
+| Binary text CNN | 13,612 | 0.817808 | 0.810574 | Component-safe default accepted |
+| Six-class text MLP | 7,556 | 0.690180 | 0.556258 | Historical default retained |
+| Binary image ResNet18 | 8,993 | 0.702991 | 0.701892 | Corrected study rejected; default retained |
+| Binary fusion | 8,993 | 0.826198 | 0.825550 | Replacement rejected; default retained |
+| Legacy six-class fusion | 3,038 | 0.728440 | 0.604342 | Legacy demo; strict qualification unmet |

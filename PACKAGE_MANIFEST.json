@@ -9,8 +9,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 32633,
-      "sha256": "0ff2fa00fe086eb9807fd8edd64ccf8d402e4e3d3467f36849029fd042c41e5e"
+      "bytes": 32892,
+      "sha256": "8186e901b7ee6dbd8deb0624f8ab35d76282e05065406d8864ea2efca40107b1"
     },
     {
       "path": "CITATION.cff",
@@ -34,8 +34,8 @@
     },
     {
       "path": "GIT_TRACKING_ALLOWLIST.txt",
-      "bytes": 31408,
-      "sha256": "395df85b35f361ced79a5fd3308154e5ff3d6ac228c5978a926cb4a6cc1796b0"
+      "bytes": 31651,
+      "sha256": "f3f15dbe88facea7cfbca4558789a24053beb7adbb15a9b8669f9c3bc2f2b844"
     },
     {
       "path": "MODEL_FREEZE.json",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2898,
-      "sha256": "283be35f324b3af8f2f4369e242f8f9b3be0b1604c8ee517c4d2dac0860a4a58"
+      "bytes": 12272,
+      "sha256": "6c2764d069403c769ac006b66a4f51f74347e53a45c3ca927582cf1d17635a8e"
     },
     {
       "path": "Setup-Laptop.ps1",
@@ -64,8 +64,8 @@
     },
     {
       "path": "docs/ACCEPTANCE.md",
-      "bytes": 2829,
-      "sha256": "a4ac0417a6bb6125eee8337dfe1d0115c53a03f069cf52d990a06647bff33dd0"
+      "bytes": 4277,
+      "sha256": "07f7386c06d006aa4bef8f927daf894d4e6b5d4d0728ccf80fb07f376ca210bb"
     },
     {
       "path": "docs/ARCHITECTURE.md",
@@ -84,8 +84,8 @@
     },
     {
       "path": "docs/MODELS.md",
-      "bytes": 1865,
-      "sha256": "0fef37cba2ca6c77828d119b88183f24cc17ca44dc91ad736105c23a7e3afd4e"
+      "bytes": 2152,
+      "sha256": "054076e20ee9c4d80e204e53baec03983188ca8ae50d3a307603672ec69396ef"
     },
     {
       "path": "docs/SCIENCE.md",
@@ -96,6 +96,46 @@
       "path": "docs/SECURITY.md",
       "bytes": 3035,
       "sha256": "a571a1b4825414a8919029b72d20cb47da33b9e5c12a10579fda04310100c120"
+    },
+    {
+      "path": "docs/assets/analysis-fusion.webp",
+      "bytes": 632636,
+      "sha256": "438dd975e97b4cd092fbbb11d82aeb9bddf219ed2047e62888b6b164008c9831"
+    },
+    {
+      "path": "docs/assets/analysis-image.webp",
+      "bytes": 517402,
+      "sha256": "15a6dec095b74ea45c61c8b3e0bfbc7a1349490e0ad59c9520c28db7d158262e"
+    },
+    {
+      "path": "docs/assets/analysis-text.webp",
+      "bytes": 554304,
+      "sha256": "ae8c1c7c26831e6654e01d4067a748aef5cf35220525bef43aef227f504d62a3"
+    },
+    {
+      "path": "docs/assets/architecture.svg",
+      "bytes": 6389,
+      "sha256": "929e0c7b3bec857c45600e939eccd0ce92f7b1f83e38fbd972ae2c1d15134e5e"
+    },
+    {
+      "path": "docs/assets/data-observatory.webp",
+      "bytes": 448134,
+      "sha256": "71dd4d6db3c1495096597d1fd5fe44db4b8d5af30591623926aa98f1d3c0f713"
+    },
+    {
+      "path": "docs/assets/how-it-works.webp",
+      "bytes": 450654,
+      "sha256": "6ade2cc2fb2f0526e58f7d151eb44ec09afdf8864b92c4e825ad2a08c6be0697"
+    },
+    {
+      "path": "docs/assets/model-lab.webp",
+      "bytes": 569354,
+      "sha256": "94ae8a7ec71c9968e13a78801f6ceb7e9de15b3d378fd883dca9a06bbbcafa1c"
+    },
+    {
+      "path": "docs/assets/technology.svg",
+      "bytes": 1459,
+      "sha256": "7a2dfeef38c7d659682d1898a96fecb9f91bdb7607b1b5e992994648d1152129"
     },
     {
       "path": "network_policy.py",

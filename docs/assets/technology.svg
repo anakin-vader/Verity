@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="34" viewBox="0 0 820 34" role="img" aria-label="Python, PyTorch, FastAPI, React, TypeScript, offline CPU inference">
+<title>Verified technology stack</title>
+<rect x="0" y="1" width="135" height="30" rx="5" fill="#24557a"/>
+<text x="67.5" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Python 3.12.10</text>
+<rect x="141" y="1" width="126" height="30" rx="5" fill="#973b30"/>
+<text x="204.0" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">PyTorch CPU</text>
+<rect x="273" y="1" width="102" height="30" rx="5" fill="#236652"/>
+<text x="324.0" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">FastAPI</text>
+<rect x="381" y="1" width="104" height="30" rx="5" fill="#28566e"/>
+<text x="433.0" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">React 19</text>
+<rect x="491" y="1" width="112" height="30" rx="5" fill="#315b9c"/>
+<text x="547.0" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">TypeScript</text>
+<rect x="609" y="1" width="128" height="30" rx="5" fill="#3b643f"/>
+<text x="673.0" y="20" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Offline CPU</text>
+</svg>

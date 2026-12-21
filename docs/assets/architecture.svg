@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 695" role="img" aria-labelledby="title desc">
+<title id="title">Verity local inference architecture</title>
+<desc id="desc">React submits inputs to FastAPI. Validation and verified model selection precede modality-specific preprocessing and CPU model execution. Scores and reliability decisions return to the interface.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#547283"/></marker></defs>
+<rect width="1200" height="695" rx="18" fill="#f5f8fa"/>
+<rect x="315" y="24" width="570" height="74" rx="12" fill="#daeadd" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="54" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">React + TypeScript frontend</text>
+<text x="600.0" y="78" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Analysis Studio · Model Lab · Data Observatory · How It Works</text>
+<rect x="315" y="130" width="570" height="74" rx="12" fill="#e5eef3" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="160" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">FastAPI + Uvicorn on localhost</text>
+<text x="600.0" y="184" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">JSON API · input validation · model selection</text>
+<rect x="24" y="130" width="245" height="74" rx="12" fill="#f8ecd4" stroke="#486273" stroke-width="1.5"/>
+<text x="146.5" y="160" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Local model catalog</text>
+<text x="146.5" y="184" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Hash-pinned registries + assets</text>
+<path d="M600 98 V130" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M269 167 H315" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="35" y="250" width="350" height="74" rx="12" fill="#e5eef3" stroke="#486273" stroke-width="1.5"/>
+<text x="210.0" y="280" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Text preprocessing</text>
+<text x="210.0" y="304" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Tokenization / TF-IDF</text>
+<rect x="425" y="250" width="350" height="74" rx="12" fill="#e5eef3" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="280" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Image preprocessing</text>
+<text x="600.0" y="304" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Validated local image / tensor</text>
+<rect x="815" y="250" width="350" height="74" rx="12" fill="#e5eef3" stroke="#486273" stroke-width="1.5"/>
+<text x="990.0" y="280" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Paired preprocessing</text>
+<text x="990.0" y="304" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Text tokens + image tensor</text>
+<rect x="35" y="370" width="350" height="74" rx="12" fill="#daeadd" stroke="#486273" stroke-width="1.5"/>
+<text x="210.0" y="400" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Text classifiers</text>
+<text x="210.0" y="424" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">CNN · MLP · registered baselines</text>
+<rect x="425" y="370" width="350" height="74" rx="12" fill="#daeadd" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="400" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Image classifiers</text>
+<text x="600.0" y="424" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Binary ResNet18 / registered models</text>
+<rect x="815" y="370" width="350" height="74" rx="12" fill="#daeadd" stroke="#486273" stroke-width="1.5"/>
+<text x="990.0" y="400" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Fusion classifiers</text>
+<text x="990.0" y="424" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Text + image encoders and head</text>
+<path d="M600 204 V226 H210 V250" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 204 V250" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 226 H990 V250" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M210 324 V370" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 324 V370" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M990 324 V370" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="315" y="490" width="570" height="74" rx="12" fill="#e5eef3" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="520" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Scores, calibration and reliability</text>
+<text x="600.0" y="544" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Ordered categories · thresholds · warnings · abstention</text>
+<path d="M210 444 V467 H600 V490" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 444 V490" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M990 444 V467 H600 V490" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="315" y="601" width="570" height="72" rx="12" fill="#daeadd" stroke="#486273" stroke-width="1.5"/>
+<text x="600.0" y="631" font-family="Arial,sans-serif" font-weight="bold" font-size="20" text-anchor="middle" fill="#153344">Results presentation in React</text>
+<text x="600.0" y="655" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#365366">Predicted category · score distribution · provenance</text>
+<path d="M600 564 V601" fill="none" stroke="#547283" stroke-width="2.5" marker-end="url(#arrow)"/>
+</svg>

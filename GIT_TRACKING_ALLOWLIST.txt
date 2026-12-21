@@ -19,6 +19,14 @@ docs/INSTALLATION.md
 docs/MODELS.md
 docs/SCIENCE.md
 docs/SECURITY.md
+docs/assets/analysis-fusion.webp
+docs/assets/analysis-image.webp
+docs/assets/analysis-text.webp
+docs/assets/architecture.svg
+docs/assets/data-observatory.webp
+docs/assets/how-it-works.webp
+docs/assets/model-lab.webp
+docs/assets/technology.svg
 network_policy.py
 platform/backend/app/__init__.py
 platform/backend/app/calibration.py
